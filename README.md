@@ -27,22 +27,23 @@ Overview Program :
 **Cara Menjalankan**
 1. Buka file program di Visual Studio Code
 2. Klik Run Code atau tekan Ctrl + Alt + N
-!(https://github.com/yuriaja/TUGAS-KDI_nalisis-dan-Implementasi-Mekanisme-Metode-Kriptografi-Algoritma-RSA/blob/main/RUN%20FILE/1.jpg))
-Masukkan nilai p (harus bilangan prima)
-
-Masukkan nilai q (harus bilangan prima)
-
-Program akan menampilkan hasil Key Generation yang berisi:
-nilai n
-nilai φ(n)
-public key (e,n)
-private key (d,n)
-
-Masukkan pesan (angka) yang akan dienkripsi
-
-Program akan menampilkan:
-Ciphertext (hasil enkripsi)
-Hasil dekripsi (pesan asli)
+![Run Program](RUN FILE/1.jpg)
+3. Masukkan nilai p (harus bilangan prima)
+![Input p](RUN FILE/2.jpg)
+4. Masukkan nilai q (harus bilangan prima)
+![Input q](RUN FILE/3.jpg)
+5. Program akan menampilkan hasil Key Generation yang berisi:
+    nilai n
+    nilai φ(n)
+    public key (e,n)
+    private key (d,n)
+6. Masukkan pesan (angka) yang akan dienkripsi
+![Key Generation](RUN FILE/4.jpg)
+7. Program akan menampilkan:
+    Ciphertext (hasil enkripsi)
+   ![Input Pesan](RUN FILE/5.jpg)
+8. Hasil dekripsi (pesan asli)
+![Hasil Program](RUN FILE/6.jpg)
 
 Output Program
 Program akan menampilkan hasil pembangkitan kunci RSA, proses enkripsi pesan, serta dekripsi pesan kembali ke bentuk asli.
