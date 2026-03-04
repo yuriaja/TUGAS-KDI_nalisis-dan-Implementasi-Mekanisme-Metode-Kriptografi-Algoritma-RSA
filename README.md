@@ -1,0 +1,2 @@
+# TUGAS-KDI_nalisis-dan-Implementasi-Mekanisme-Metode-Kriptografi-Algoritma-RSA
+Program ini merupakan implementasi sederhana algoritma kriptografi RSA menggunakan C++ tanpa library eksternal. Program melakukan proses pembangkitan kunci (public key dan private key), enkripsi pesan, serta dekripsi pesan. Implementasi ini dibuat untuk memahami konsep dasar RSA dan cara kerja kriptografi asimetris secara sederhana.
