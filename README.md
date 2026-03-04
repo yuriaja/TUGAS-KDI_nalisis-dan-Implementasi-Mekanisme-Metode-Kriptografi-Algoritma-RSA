@@ -26,24 +26,35 @@ Overview Program :
 
 **Cara Menjalankan**
 1. Buka file program di Visual Studio Code
+
 2. Klik Run Code atau tekan Ctrl + Alt + N
-![Run Program](RUN FILE/1.jpg)
+
+![Run Program](RUN%20FILE/1.jpg)
+
 3. Masukkan nilai p (harus bilangan prima)
-![Input p](RUN FILE/2.jpg)
+
+![Input p](RUN%20FILE/2.jpg)
+
 4. Masukkan nilai q (harus bilangan prima)
-![Input q](RUN FILE/3.jpg)
+
+![Input q](RUN%20FILE/3.jpg)
+
 5. Program akan menampilkan hasil Key Generation yang berisi:
-    nilai n
-    nilai φ(n)
-    public key (e,n)
-    private key (d,n)
+- nilai n
+- nilai φ(n)
+- public key (e,n)
+- private key (d,n)
+
+![Key Generation](RUN%20FILE/4.jpg)
+
 6. Masukkan pesan (angka) yang akan dienkripsi
-![Key Generation](RUN FILE/4.jpg)
-7. Program akan menampilkan:
-    Ciphertext (hasil enkripsi)
-   ![Input Pesan](RUN FILE/5.jpg)
-8. Hasil dekripsi (pesan asli)
-![Hasil Program](RUN FILE/6.jpg)
+
+![Input Pesan](RUN%20FILE/5.jpg)
+
+7. Program akan menampilkan Ciphertext (hasil enkripsi) dan hasil dekripsi
+
+![Hasil Program](RUN%20FILE/6.jpg)
+
 
 Output Program
 Program akan menampilkan hasil pembangkitan kunci RSA, proses enkripsi pesan, serta dekripsi pesan kembali ke bentuk asli.
